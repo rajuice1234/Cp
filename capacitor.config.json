@@ -1,0 +1,7 @@
+{
+  "appId": "com.raj.sunny",
+  "appName": "Sunny",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": true }
+}
